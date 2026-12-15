@@ -1,0 +1,49 @@
+{
+  "llama_bin_dir": "C:/kk-quant/llama.cpp",
+  "models": [
+    {
+      "name": "qwen25-3b",
+      "repo": "bartowski/Qwen2.5-3B-Instruct-GGUF",
+      "pattern": "f16",
+      "ngl": 99
+    },
+    {
+      "name": "llama32-3b",
+      "repo": "bartowski/Llama-3.2-3B-Instruct-GGUF",
+      "pattern": "f16",
+      "ngl": 99
+    },
+    {
+      "name": "gemma3-4b",
+      "repo": "bartowski/google_gemma-3-4b-it-GGUF",
+      "pattern": "f16",
+      "ngl": 99,
+      "ngl_f16": 22
+    }
+  ],
+  "quants_plain": [
+    "Q8_0"
+  ],
+  "quants_calib": [
+    "Q4_K_M",
+    "Q3_K_M",
+    "Q2_K"
+  ],
+  "calibs": [
+    "none",
+    "en",
+    "kk",
+    "mix"
+  ],
+  "langs": {
+    "kk": "kaz_Cyrl",
+    "ru": "rus_Cyrl",
+    "en": "eng_Latn",
+    "tr": "tur_Latn"
+  },
+  "eval_sentences": 250,
+  "kazmmlu_per_lang": 300,
+  "bench_reps": 5,
+  "cooldown_s": 20,
+  "seed": 0
+}

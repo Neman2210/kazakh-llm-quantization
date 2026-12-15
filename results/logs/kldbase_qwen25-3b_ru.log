@@ -1,0 +1,14 @@
+0.10 minutes
+[1]6.8586,[2]6.6678,[3]5.6579,[4]5.5602,[5]5.4881,[6]5.5430,[7]5.5958,[8]5.8248,[9]5.8424,[10]5.9278,[11]5.8834,[12]6.0053,[13]6.0393,[14]6.1018,[15]6.2372,[16]6.3429,[17]6.5443,[18]6.6108,[19]6.6870,[20]6.7209,[21]6.6789,[22]6.5786,[23]6.6760,[24]6.6821,
+
+
+0.00.874.987 W common_fit_params: failed to fit params to free device memory: n_gpu_layers already set by user to 99, abort
+0.01.061.603 W load: control-looking token: 128247 '</s>' was not control-type; this is probably a bug in the model. its type will be overridden
+0.09.386.078 I cmn          init: llama threadpool init, n_threads = 16
+0.09.781.581 I 
+0.09.781.775 I system_info: n_threads = 16 (n_threads_batch = 16) / 24 | CUDA : ARCHS = 750,800,860,890,900,1030,1200,1210 | USE_GRAPHS = 1 | FA_QUANTS = q4_0-q4_0,q8_0-q8_0,f16-f16,bf16-bf16,f8_e4m3-f8_e4m3 | NATIVE_FP8 = 1 | BLACKWELL_NATIVE_FP4 = 1 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX_VNNI = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | LLAMAFILE = 1 | OPENMP = 1 | REPACK = 1 | 
+0.09.782.879 I perplexity: saving all logits to C:\kk-quant\kk-quant\models\qwen25-3b\base_ru.kld
+0.09.786.473 I perplexity: tokenizing the input ..
+0.09.815.097 I perplexity: tokenization took 32.123 ms
+0.09.815.695 I perplexity: calculating perplexity over 24 chunks, n_ctx=512, batch_size=2048, n_seq=4
+0.10.905.021 I perplexity: 1.02 seconds per pass - ETA 0.15.723.622 I Final estimate: PPL = 6.6821 +/- 0.20786

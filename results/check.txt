@@ -1,0 +1,23 @@
+Python: 3.14.7
+OK   C:\kk-quant\llama.cpp\llama-quantize.exe
+OK   C:\kk-quant\llama.cpp\llama-imatrix.exe
+OK   C:\kk-quant\llama.cpp\llama-perplexity.exe
+OK   C:\kk-quant\llama.cpp\llama-bench.exe
+OK   C:\kk-quant\llama.cpp\llama-server.exe
+
+--- nvidia-smi ---
+name, memory.total [MiB], driver_version, power.draw [W], power.limit [W]
+NVIDIA GeForce RTX 5060 Laptop GPU, 8151 MiB, 610.88, 3.66 W, [N/A]
+
+ВНИМАНИЕ: power.draw недоступен -> энергию через nvidia-smi не измерить.
+--- llama-bench (проверка, что CUDA-сборка запускается) ---
+> C:\kk-quant\llama.cpp\llama-bench.exe --help
+usage: C:\kk-quant\llama.cpp\llama-bench.exe [options]
+
+options:
+  -h, --help
+  --version                                   show version and build info
+  --numa <distribute|isolate|numactl>         numa mode (default: disabled)
+  -r, --repetitions <n>                       number of times to repeat 
+
+Свободно на диске: 514 ГБ (нужно ~40 ГБ под модели + временные файлы)

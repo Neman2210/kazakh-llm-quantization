@@ -1,0 +1,54 @@
+[
+  {
+    "build_commit": "756aea708",
+    "build_number": 13132,
+    "cpu_info": "13th Gen Intel(R) Core(TM) i7-13700HX",
+    "gpu_info": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "backends": "CUDA",
+    "model_filename": "C:\\kk-quant\\kk-quant\\models\\qwen25-3b\\f16.gguf",
+    "model_type": "qwen2 3B F16",
+    "model_size": 6172360704,
+    "model_n_params": 3085938688,
+    "n_batch": 2048,
+    "n_ubatch": 512,
+    "n_threads": 16,
+    "cpu_mask": "0x0",
+    "cpu_strict": false,
+    "poll": 50,
+    "type_k": "f16",
+    "type_v": "f16",
+    "n_gpu_layers": 99,
+    "n_cpu_moe": 0,
+    "split_mode": "layer",
+    "main_gpu": 0,
+    "no_kv_offload": false,
+    "flash_attn": -1,
+    "devices": "auto",
+    "tensor_split": "0.00",
+    "tensor_buft_overrides": "none",
+    "load_mode": "auto",
+    "lazy_mode": "auto",
+    "embeddings": false,
+    "no_op_offload": 0,
+    "no_host": false,
+    "repack": true,
+    "fit_target": 0,
+    "fit_min_ctx": 0,
+    "n_prompt": 0,
+    "n_gen": 256,
+    "n_depth": 0,
+    "test_time": "2026-12-15T06:46:25Z",
+    "avg_ns": 5070795000,
+    "stddev_ns": 105405342,
+    "avg_ts": 50.502671,
+    "stddev_ts": 1.051880,
+    "samples_ns": [ 4932971500, 5052615900, 5188155800, 5162900500, 5017331300 ],
+    "samples_ts": [ 51.8957, 50.6668, 49.3432, 49.5845, 51.0231 ]
+  }
+]
+
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 8150 MiB):
+  Device 0: NVIDIA GeForce RTX 5060 Laptop GPU, compute capability 12.0, VMM: yes, VRAM: 8150 MiB
+load_backend: loaded CUDA backend from C:\kk-quant\llama.cpp\ggml-cuda.dll
+load_backend: loaded RPC backend from C:\kk-quant\llama.cpp\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\kk-quant\llama.cpp\ggml-cpu-alderlake.dll

@@ -1,0 +1,13 @@
+0.20 minutes
+[1]17.0286,[2]9.6162,[3]11.6011,[4]11.0383,[5]11.0935,[6]12.7358,[7]13.2060,[8]12.4938,[9]12.8170,[10]13.1539,[11]12.9360,[12]13.0271,[13]13.2147,[14]13.5003,[15]14.1630,[16]14.2272,[17]14.0243,[18]14.0405,[19]14.0991,
+
+
+0.01.221.306 W load: control-looking token:    212 '</s>' was not control-type; this is probably a bug in the model. its type will be overridden
+0.09.375.501 I cmn          init: llama threadpool init, n_threads = 16
+0.10.233.674 I 
+0.10.233.730 I system_info: n_threads = 16 (n_threads_batch = 16) / 24 | CUDA : ARCHS = 750,800,860,890,900,1030,1200,1210 | USE_GRAPHS = 1 | FA_QUANTS = q4_0-q4_0,q8_0-q8_0,f16-f16,bf16-bf16,f8_e4m3-f8_e4m3 | NATIVE_FP8 = 1 | BLACKWELL_NATIVE_FP4 = 1 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX_VNNI = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | LLAMAFILE = 1 | OPENMP = 1 | REPACK = 1 | 
+0.10.234.711 I perplexity: saving all logits to C:\kk-quant\kk-quant\models\gemma3-4b\base_ru.kld
+0.10.235.007 I perplexity: tokenizing the input ..
+0.10.261.654 I perplexity: tokenization took 26.921 ms
+0.10.262.042 I perplexity: calculating perplexity over 19 chunks, n_ctx=512, batch_size=2048, n_seq=4
+0.12.914.305 I perplexity: 2.57 seconds per pass - ETA 0.25.102.097 I Final estimate: PPL = 14.0991 +/- 0.73134

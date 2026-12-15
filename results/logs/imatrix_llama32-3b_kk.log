@@ -1,0 +1,76 @@
+8.83 minutes
+[1]17.1787,[2]14.9576,[3]14.1717,[4]14.4195,[5]13.4135,[6]14.5477,[7]13.9636,[8]13.3514,
+[9]13.6338,[10]13.4529,[11]13.7225,[12]13.7435,[13]13.5574,[14]13.7368,[15]13.7765,[16]13.6300,
+[17]13.6511,[18]13.4141,[19]13.6259,[20]13.5935,[21]13.6666,[22]13.7124,[23]13.9282,[24]13.9202,[25]13.9658,[26]14.0248,[27]13.9618,[28]14.0377,
+[29]14.0524,[30]13.9232,[31]13.9972,[32]14.1131,[33]14.3389,[34]14.2382,[35]14.2409,[36]14.2543,
+[37]14.4827,[38]14.5798,[39]14.6098,[40]14.6214,[41]14.6269,[42]14.5939,[43]14.5738,[44]14.4888,[45]14.3487,[46]14.3883,[47]14.4132,[48]14.4660,
+[49]14.4103,[50]14.3804,[51]14.3654,[52]14.4094,[53]14.3284,[54]14.2154,[55]14.1858,[56]14.1346,
+[57]14.1676,[58]14.1127,[59]14.0507,[60]13.9714,[61]13.8884,[62]13.8318,[63]13.7459,[64]13.7563,[65]13.6336,[66]13.6040,[67]13.5055,[68]13.5159,
+[69]13.4402,[70]13.4678,[71]13.4706,[72]13.4885,[73]13.4661,[74]13.3882,[75]13.3138,[76]13.2814,
+[77]13.2593,[78]13.2216,[79]13.1790,[80]13.1534,[81]13.1053,[82]13.0152,[83]13.0514,[84]13.0307,[85]13.0065,[86]13.0010,[87]12.9647,[88]12.9177,
+[89]12.8741,[90]12.8460,[91]12.8504,[92]12.7939,[93]12.7474,[94]12.7154,[95]12.6406,[96]12.6040,
+[97]12.5898,[98]12.5570,[99]12.5519,[100]12.5514,[101]12.5466,[102]12.5478,[103]12.5637,[104]12.5219,[105]12.5350,[106]12.5550,[107]12.4996,[108]12.5038,
+[109]12.5251,[110]12.5303,[111]12.5609,[112]12.6178,[113]12.6585,[114]12.6636,[115]12.6837,[116]12.6863,
+[117]12.6907,[118]12.6542,[119]12.6219,[120]12.6243,[121]12.6152,[122]12.5997,[123]12.5918,[124]12.5893,[125]12.5727,[126]12.5782,[127]12.5921,[128]12.6128,
+[129]12.6331,[130]12.6232,[131]12.6410,[132]12.6267,[133]12.6038,[134]12.6113,[135]12.6281,[136]12.6032,
+[137]12.6158,[138]12.6301,[139]12.5997,[140]12.6012,[141]12.5845,[142]12.5603,[143]12.5245,[144]12.5224,[145]12.4817,[146]12.4996,[147]12.4669,[148]12.4724,
+[149]12.4688,[150]12.4572,[151]12.4354,[152]12.4377,[153]12.4539,[154]12.4507,
+Final estimate: PPL = 12.4507 +/- 0.16042
+
+
+
+0.01.195.726 W common_fit_params: failed to fit params to free device memory: n_gpu_layers already set by user to 99, abort
+0.10.790.450 I cmn          init: llama threadpool init, n_threads = 16
+0.10.790.487 I 
+0.10.790.542 I system_info: n_threads = 16 (n_threads_batch = 16) / 24 | CUDA : ARCHS = 750,800,860,890,900,1030,1200,1210 | USE_GRAPHS = 1 | FA_QUANTS = q4_0-q4_0,q8_0-q8_0,f16-f16,bf16-bf16,f8_e4m3-f8_e4m3 | NATIVE_FP8 = 1 | BLACKWELL_NATIVE_FP4 = 1 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX_VNNI = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | LLAMAFILE = 1 | OPENMP = 1 | REPACK = 1 | 
+0.10.790.580 I compute_imatrix: tokenizing the input ..
+0.10.881.437 I compute_imatrix: tokenization took 90.847 ms
+0.10.881.532 I compute_imatrix: computing over 154 chunks, n_ctx=512, batch_size=2048, n_seq=4
+0.24.656.642 I compute_imatrix: 13.78 seconds per pass - ETA 0.29.228.210 W 
+save_imatrix: saving imatrix using GGUF format with a different suffix than .gguf
+0.29.228.218 W save_imatrix: if you want the previous imatrix format, use --output-format dat
+0.35.301.999 W 
+save_imatrix: saving imatrix using GGUF format with a different suffix than .gguf
+0.35.302.006 W save_imatrix: if you want the previous imatrix format, use --output-format dat
+0.41.766.394 W 
+save_imatrix: saving imatrix using GGUF format with a different suffix than .gguf
+0.41.766.398 W save_imatrix: if you want the previous imatrix format, use --output-format dat
+0.48.110.083 W 
+save_imatrix: saving imatrix using GGUF format with a different suffix than .gguf
+0.48.110.087 W save_imatrix: if you want the previous imatrix format, use --output-format dat
+0.54.743.167 W 
+save_imatrix: saving imatrix using GGUF format with a different suffix than .gguf
+0.54.743.174 W save_imatrix: if you want the previous imatrix format, use --output-format dat
+1.00.405.110 W 
+save_imatrix: saving imatrix using GGUF format with a different suffix than .gguf
+1.00.405.117 W save_imatrix: if you want the previous imatrix format, use --output-format dat
+1.06.562.543 W 
+save_imatrix: saving imatrix using GGUF format with a different suffix than .gguf
+1.06.562.547 W save_imatrix: if you want the previous imatrix format, use --output-format dat
+1.13.103.183 W 
+save_imatrix: saving imatrix using GGUF format with a different suffix than .gguf
+1.13.103.189 W save_imatrix: if you want the previous imatrix format, use --output-format dat
+1.20.098.917 W 
+save_imatrix: saving imatrix using GGUF format with a different suffix than .gguf
+1.20.098.921 W save_imatrix: if you want the previous imatrix format, use --output-format dat
+1.38.281.110 W 
+save_imatrix: saving imatrix using GGUF format with a different suffix than .gguf
+1.38.281.116 W save_imatrix: if you want the previous imatrix format, use --output-format dat
+2.00.681.914 W 
+save_imatrix: saving imatrix using GGUF format with a different suffix than .gguf
+2.00.681.919 W save_imatrix: if you want the previous imatrix format, use --output-format dat
+2.15.452.638 W 
+save_imatrix: saving imatrix using GGUF format with a different suffix than .gguf
+2.15.452.645 W save_imatrix: if you want the previous imatrix format, use --output-format dat
+2.30.501.926 W 
+save_imatrix: saving imatrix using GGUF format with a different suffix than .gguf
+2.30.501.935 W save_imatrix: if you want the previous imatrix format, use --output-format dat
+3.43.404.309 W 
+save_imatrix: saving imatrix using GGUF format with a different suffix than .gguf
+3.43.404.319 W save_imatrix: if you want the previous imatrix format, use --output-format dat
+3.49.462.805 W 
+save_imatrix: saving imatrix using GGUF format with a different suffix than .gguf
+3.49.462.811 W save_imatrix: if you want the previous imatrix format, use --output-format dat
+3.54.061.285 W 
+save_imatrix: saving imatrix using GGUF format with a different suffix than .gguf
+3.54.061.290 W save_imatrix: if you want the previous imatrix format, use --output-format dat

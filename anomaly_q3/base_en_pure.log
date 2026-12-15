@@ -1,0 +1,12 @@
+0.00.518.241 W load: control-looking token: 128247 '</s>' was not control-type; this is probably a bug in the model. its type will be overridden
+0.02.465.848 I cmn          init: llama threadpool init, n_threads = 16
+0.05.873.103 I 
+0.05.874.061 I system_info: n_threads = 16 (n_threads_batch = 16) / 24 | CUDA : ARCHS = 750,800,860,890,900,1030,1200,1210 | USE_GRAPHS = 1 | FA_QUANTS = q4_0-q4_0,q8_0-q8_0,f16-f16,bf16-bf16,f8_e4m3-f8_e4m3 | NATIVE_FP8 = 1 | BLACKWELL_NATIVE_FP4 = 1 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX_VNNI = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | LLAMAFILE = 1 | OPENMP = 1 | REPACK = 1 | 
+0.05.875.355 I perplexity: saving all logits to C:/kk-quant/kk-quant/diag/base_en_pure.kld
+0.05.875.384 I perplexity: tokenizing the input ..
+0.05.940.775 I perplexity: tokenization took 65.377 ms
+0.05.940.847 I perplexity: calculating perplexity over 13 chunks, n_ctx=512, batch_size=2048, n_seq=4
+0.32.157.075 I perplexity: 26.17 seconds per pass - ETA 1.42 minutes
+[1]19.9278,[2]16.8113,[3]13.9038,[4]14.5613,[5]14.8565,[6]14.1531,[7]14.0235,[8]13.7579,[9]13.8342,[10]13.5145,[11]13.3564,[12]13.3982,[13]13.2541,
+1.38.512.028 I Final estimate: PPL = 13.2541 +/- 0.63396
+

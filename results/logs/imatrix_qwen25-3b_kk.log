@@ -1,0 +1,77 @@
+2.65 minutes
+[1]17.3630,[2]12.8550,[3]13.8272,[4]14.0238,[5]13.2268,[6]12.6283,[7]12.0829,[8]11.5219,
+[9]11.3351,[10]11.2488,[11]11.2192,[12]11.0668,[13]10.9975,[14]11.2745,[15]11.5508,[16]11.4198,
+[17]11.3837,[18]11.4622,[19]11.4615,[20]11.6496,[21]11.6297,[22]11.5771,[23]11.7539,[24]11.6515,[25]11.5661,[26]11.4897,[27]11.4203,[28]11.4280,
+[29]11.2740,[30]11.2017,[31]11.2669,[32]11.2403,[33]11.4385,[34]11.3831,[35]11.4262,[36]11.4229,
+[37]11.5125,[38]11.5938,[39]11.6085,[40]11.5938,[41]11.6091,[42]11.5711,[43]11.5604,[44]11.5178,[45]11.4906,[46]11.5022,[47]11.5416,[48]11.5649,
+[49]11.5258,[50]11.5371,[51]11.6053,[52]11.5586,[53]11.4911,[54]11.3928,[55]11.3849,[56]11.3822,
+[57]11.4138,[58]11.3453,[59]11.3567,[60]11.3178,[61]11.2745,[62]11.2644,[63]11.1349,[64]11.1899,[65]11.0657,[66]11.0689,[67]10.9924,[68]10.9815,
+[69]10.9606,[70]10.9465,[71]10.9811,[72]11.0247,[73]10.9958,[74]10.9436,[75]10.9732,[76]10.9482,
+[77]10.8849,[78]10.8634,[79]10.7829,[80]10.7686,[81]10.7868,[82]10.7606,[83]10.7262,[84]10.7367,[85]10.6997,[86]10.6696,[87]10.6838,[88]10.5905,
+[89]10.5699,[90]10.5491,[91]10.5630,[92]10.5397,[93]10.4965,[94]10.5149,[95]10.4603,[96]10.3798,
+[97]10.3368,[98]10.2810,[99]10.2524,[100]10.2508,[101]10.2378,[102]10.2349,[103]10.2347,[104]10.2048,[105]10.2079,[106]10.2257,[107]10.1985,[108]10.1821,
+[109]10.1796,[110]10.1975,[111]10.2078,[112]10.2337,[113]10.2775,[114]10.2658,[115]10.2612,[116]10.2757,
+[117]10.2829,[118]10.2659,[119]10.2235,[120]10.2045,[121]10.1898,[122]10.1699,[123]10.1584,[124]10.1468,[125]10.1283,[126]10.1094,[127]10.1070,[128]10.1128,
+[129]10.0975,[130]10.1017,[131]10.1106,[132]10.0827,[133]10.0742,[134]10.0859,[135]10.0865,[136]10.0678,
+[137]10.0936,[138]10.0893,[139]10.0963,[140]10.0898,[141]10.0703,[142]10.0633,[143]10.0403,[144]10.0260,[145]9.9957,[146]9.9838,[147]9.9761,[148]9.9632,
+[149]9.9621,[150]9.9757,[151]9.9334,[152]9.9202,[153]9.9206,[154]9.9372,
+Final estimate: PPL = 9.9372 +/- 0.12648
+
+
+
+0.00.983.796 W common_fit_params: failed to fit params to free device memory: n_gpu_layers already set by user to 99, abort
+0.01.297.427 W load: control-looking token: 128247 '</s>' was not control-type; this is probably a bug in the model. its type will be overridden
+0.07.624.859 I cmn          init: llama threadpool init, n_threads = 16
+0.07.624.915 I 
+0.07.625.025 I system_info: n_threads = 16 (n_threads_batch = 16) / 24 | CUDA : ARCHS = 750,800,860,890,900,1030,1200,1210 | USE_GRAPHS = 1 | FA_QUANTS = q4_0-q4_0,q8_0-q8_0,f16-f16,bf16-bf16,f8_e4m3-f8_e4m3 | NATIVE_FP8 = 1 | BLACKWELL_NATIVE_FP4 = 1 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX_VNNI = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | LLAMAFILE = 1 | OPENMP = 1 | REPACK = 1 | 
+0.07.625.047 I compute_imatrix: tokenizing the input ..
+0.07.728.717 I compute_imatrix: tokenization took 103.66 ms
+0.07.728.904 I compute_imatrix: computing over 154 chunks, n_ctx=512, batch_size=2048, n_seq=4
+0.11.871.074 I compute_imatrix: 4.14 seconds per pass - ETA 0.16.192.601 W 
+save_imatrix: saving imatrix using GGUF format with a different suffix than .gguf
+0.16.192.607 W save_imatrix: if you want the previous imatrix format, use --output-format dat
+0.24.413.998 W 
+save_imatrix: saving imatrix using GGUF format with a different suffix than .gguf
+0.24.414.005 W save_imatrix: if you want the previous imatrix format, use --output-format dat
+0.32.402.081 W 
+save_imatrix: saving imatrix using GGUF format with a different suffix than .gguf
+0.32.402.085 W save_imatrix: if you want the previous imatrix format, use --output-format dat
+0.39.965.834 W 
+save_imatrix: saving imatrix using GGUF format with a different suffix than .gguf
+0.39.965.838 W save_imatrix: if you want the previous imatrix format, use --output-format dat
+0.48.148.003 W 
+save_imatrix: saving imatrix using GGUF format with a different suffix than .gguf
+0.48.148.006 W save_imatrix: if you want the previous imatrix format, use --output-format dat
+0.55.891.535 W 
+save_imatrix: saving imatrix using GGUF format with a different suffix than .gguf
+0.55.891.554 W save_imatrix: if you want the previous imatrix format, use --output-format dat
+1.03.987.317 W 
+save_imatrix: saving imatrix using GGUF format with a different suffix than .gguf
+1.03.987.323 W save_imatrix: if you want the previous imatrix format, use --output-format dat
+1.12.122.380 W 
+save_imatrix: saving imatrix using GGUF format with a different suffix than .gguf
+1.12.122.389 W save_imatrix: if you want the previous imatrix format, use --output-format dat
+1.19.823.332 W 
+save_imatrix: saving imatrix using GGUF format with a different suffix than .gguf
+1.19.823.341 W save_imatrix: if you want the previous imatrix format, use --output-format dat
+1.27.085.332 W 
+save_imatrix: saving imatrix using GGUF format with a different suffix than .gguf
+1.27.085.336 W save_imatrix: if you want the previous imatrix format, use --output-format dat
+1.34.109.365 W 
+save_imatrix: saving imatrix using GGUF format with a different suffix than .gguf
+1.34.109.371 W save_imatrix: if you want the previous imatrix format, use --output-format dat
+1.40.694.087 W 
+save_imatrix: saving imatrix using GGUF format with a different suffix than .gguf
+1.40.694.094 W save_imatrix: if you want the previous imatrix format, use --output-format dat
+1.47.188.144 W 
+save_imatrix: saving imatrix using GGUF format with a different suffix than .gguf
+1.47.188.150 W save_imatrix: if you want the previous imatrix format, use --output-format dat
+1.54.252.283 W 
+save_imatrix: saving imatrix using GGUF format with a different suffix than .gguf
+1.54.252.287 W save_imatrix: if you want the previous imatrix format, use --output-format dat
+2.01.218.205 W 
+save_imatrix: saving imatrix using GGUF format with a different suffix than .gguf
+2.01.218.212 W save_imatrix: if you want the previous imatrix format, use --output-format dat
+2.04.714.029 W 
+save_imatrix: saving imatrix using GGUF format with a different suffix than .gguf
+2.04.714.030 W save_imatrix: if you want the previous imatrix format, use --output-format dat

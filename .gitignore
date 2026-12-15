@@ -1,0 +1,7 @@
+models/
+data/
+__pycache__/
+*.gguf
+*.kld
+*.dat
+.chrome_tmp/

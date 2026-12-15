@@ -1,0 +1,34 @@
+qwen25-3b простой, Вт: 5.016326530612245
+> C:\kk-quant\llama.cpp\llama-bench.exe -m C:\kk-quant\kk-quant\models\qwen25-3b\f16.gguf -p 512 -n 0 -r 5 -ngl 99 -o json
+> C:\kk-quant\llama.cpp\llama-bench.exe -m C:\kk-quant\kk-quant\models\qwen25-3b\f16.gguf -p 0 -n 256 -r 5 -ngl 99 -o json
+> C:\kk-quant\llama.cpp\llama-bench.exe -m C:\kk-quant\kk-quant\models\qwen25-3b\Q8_0_none.gguf -p 512 -n 0 -r 5 -ngl 99 -o json
+> C:\kk-quant\llama.cpp\llama-bench.exe -m C:\kk-quant\kk-quant\models\qwen25-3b\Q8_0_none.gguf -p 0 -n 256 -r 5 -ngl 99 -o json
+> C:\kk-quant\llama.cpp\llama-bench.exe -m C:\kk-quant\kk-quant\models\qwen25-3b\Q4_K_M_none.gguf -p 512 -n 0 -r 5 -ngl 99 -o json
+> C:\kk-quant\llama.cpp\llama-bench.exe -m C:\kk-quant\kk-quant\models\qwen25-3b\Q4_K_M_none.gguf -p 0 -n 256 -r 5 -ngl 99 -o json
+> C:\kk-quant\llama.cpp\llama-bench.exe -m C:\kk-quant\kk-quant\models\qwen25-3b\Q3_K_M_none.gguf -p 512 -n 0 -r 5 -ngl 99 -o json
+> C:\kk-quant\llama.cpp\llama-bench.exe -m C:\kk-quant\kk-quant\models\qwen25-3b\Q3_K_M_none.gguf -p 0 -n 256 -r 5 -ngl 99 -o json
+> C:\kk-quant\llama.cpp\llama-bench.exe -m C:\kk-quant\kk-quant\models\qwen25-3b\Q2_K_none.gguf -p 512 -n 0 -r 5 -ngl 99 -o json
+> C:\kk-quant\llama.cpp\llama-bench.exe -m C:\kk-quant\kk-quant\models\qwen25-3b\Q2_K_none.gguf -p 0 -n 256 -r 5 -ngl 99 -o json
+llama32-3b простой, Вт: 11.143265306122448
+> C:\kk-quant\llama.cpp\llama-bench.exe -m C:\kk-quant\kk-quant\models\llama32-3b\f16.gguf -p 512 -n 0 -r 5 -ngl 99 -o json
+> C:\kk-quant\llama.cpp\llama-bench.exe -m C:\kk-quant\kk-quant\models\llama32-3b\f16.gguf -p 0 -n 256 -r 5 -ngl 99 -o json
+> C:\kk-quant\llama.cpp\llama-bench.exe -m C:\kk-quant\kk-quant\models\llama32-3b\Q8_0_none.gguf -p 512 -n 0 -r 5 -ngl 99 -o json
+> C:\kk-quant\llama.cpp\llama-bench.exe -m C:\kk-quant\kk-quant\models\llama32-3b\Q8_0_none.gguf -p 0 -n 256 -r 5 -ngl 99 -o json
+> C:\kk-quant\llama.cpp\llama-bench.exe -m C:\kk-quant\kk-quant\models\llama32-3b\Q4_K_M_none.gguf -p 512 -n 0 -r 5 -ngl 99 -o json
+> C:\kk-quant\llama.cpp\llama-bench.exe -m C:\kk-quant\kk-quant\models\llama32-3b\Q4_K_M_none.gguf -p 0 -n 256 -r 5 -ngl 99 -o json
+> C:\kk-quant\llama.cpp\llama-bench.exe -m C:\kk-quant\kk-quant\models\llama32-3b\Q3_K_M_none.gguf -p 512 -n 0 -r 5 -ngl 99 -o json
+> C:\kk-quant\llama.cpp\llama-bench.exe -m C:\kk-quant\kk-quant\models\llama32-3b\Q3_K_M_none.gguf -p 0 -n 256 -r 5 -ngl 99 -o json
+> C:\kk-quant\llama.cpp\llama-bench.exe -m C:\kk-quant\kk-quant\models\llama32-3b\Q2_K_none.gguf -p 512 -n 0 -r 5 -ngl 99 -o json
+> C:\kk-quant\llama.cpp\llama-bench.exe -m C:\kk-quant\kk-quant\models\llama32-3b\Q2_K_none.gguf -p 0 -n 256 -r 5 -ngl 99 -o json
+gemma3-4b простой, Вт: 11.33469387755102
+> C:\kk-quant\llama.cpp\llama-bench.exe -m C:\kk-quant\kk-quant\models\gemma3-4b\f16.gguf -p 512 -n 0 -r 5 -ngl 22 -o json
+> C:\kk-quant\llama.cpp\llama-bench.exe -m C:\kk-quant\kk-quant\models\gemma3-4b\f16.gguf -p 0 -n 256 -r 5 -ngl 22 -o json
+> C:\kk-quant\llama.cpp\llama-bench.exe -m C:\kk-quant\kk-quant\models\gemma3-4b\Q8_0_none.gguf -p 512 -n 0 -r 5 -ngl 99 -o json
+> C:\kk-quant\llama.cpp\llama-bench.exe -m C:\kk-quant\kk-quant\models\gemma3-4b\Q8_0_none.gguf -p 0 -n 256 -r 5 -ngl 99 -o json
+> C:\kk-quant\llama.cpp\llama-bench.exe -m C:\kk-quant\kk-quant\models\gemma3-4b\Q4_K_M_none.gguf -p 512 -n 0 -r 5 -ngl 99 -o json
+> C:\kk-quant\llama.cpp\llama-bench.exe -m C:\kk-quant\kk-quant\models\gemma3-4b\Q4_K_M_none.gguf -p 0 -n 256 -r 5 -ngl 99 -o json
+> C:\kk-quant\llama.cpp\llama-bench.exe -m C:\kk-quant\kk-quant\models\gemma3-4b\Q3_K_M_none.gguf -p 512 -n 0 -r 5 -ngl 99 -o json
+> C:\kk-quant\llama.cpp\llama-bench.exe -m C:\kk-quant\kk-quant\models\gemma3-4b\Q3_K_M_none.gguf -p 0 -n 256 -r 5 -ngl 99 -o json
+> C:\kk-quant\llama.cpp\llama-bench.exe -m C:\kk-quant\kk-quant\models\gemma3-4b\Q2_K_none.gguf -p 512 -n 0 -r 5 -ngl 99 -o json
+> C:\kk-quant\llama.cpp\llama-bench.exe -m C:\kk-quant\kk-quant\models\gemma3-4b\Q2_K_none.gguf -p 0 -n 256 -r 5 -ngl 99 -o json
+Готово -> C:\kk-quant\kk-quant\results\speed_energy.csv

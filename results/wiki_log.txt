@@ -1,0 +1,55 @@
+> C:\kk-quant\llama.cpp\llama-imatrix.exe -m C:\kk-quant\kk-quant\models\qwen25-3b\f16.gguf -f C:\kk-quant\kk-quant\data\calib_wiki.txt -o C:\kk-quant\kk-quant\models\qwen25-3b\imatrix_wiki.dat -ngl 99
+> C:\kk-quant\llama.cpp\llama-quantize.exe --imatrix C:\kk-quant\kk-quant\models\qwen25-3b\imatrix_wiki.dat C:\kk-quant\kk-quant\models\qwen25-3b\f16.gguf C:\kk-quant\kk-quant\models\qwen25-3b\Q4_K_M_wiki.gguf Q4_K_M
+> C:\kk-quant\llama.cpp\llama-quantize.exe --imatrix C:\kk-quant\kk-quant\models\qwen25-3b\imatrix_wiki.dat C:\kk-quant\kk-quant\models\qwen25-3b\f16.gguf C:\kk-quant\kk-quant\models\qwen25-3b\Q3_K_M_wiki.gguf Q3_K_M
+> C:\kk-quant\llama.cpp\llama-quantize.exe --imatrix C:\kk-quant\kk-quant\models\qwen25-3b\imatrix_wiki.dat C:\kk-quant\kk-quant\models\qwen25-3b\f16.gguf C:\kk-quant\kk-quant\models\qwen25-3b\Q2_K_wiki.gguf Q2_K
+> C:\kk-quant\llama.cpp\llama-perplexity.exe -m C:\kk-quant\kk-quant\models\qwen25-3b\f16.gguf -f C:\kk-quant\kk-quant\data\eval_kk.txt --kl-divergence-base C:\kk-quant\kk-quant\models\qwen25-3b\base_kk.kld -ngl 99 -c 512
+> C:\kk-quant\llama.cpp\llama-perplexity.exe -m C:\kk-quant\kk-quant\models\qwen25-3b\Q4_K_M_wiki.gguf -f C:\kk-quant\kk-quant\data\eval_kk.txt --kl-divergence-base C:\kk-quant\kk-quant\models\qwen25-3b\base_kk.kld --kl-divergence -ngl 99 -c 512
+qwen25-3b Q4_K_M kk {'ppl_q': 11.725408, 'ppl_base': 11.319257, 'kld': 0.06915, 'same_top': 84.941}
+> C:\kk-quant\llama.cpp\llama-perplexity.exe -m C:\kk-quant\kk-quant\models\qwen25-3b\Q3_K_M_wiki.gguf -f C:\kk-quant\kk-quant\data\eval_kk.txt --kl-divergence-base C:\kk-quant\kk-quant\models\qwen25-3b\base_kk.kld --kl-divergence -ngl 99 -c 512
+qwen25-3b Q3_K_M kk {'ppl_q': 15.841139, 'ppl_base': 11.319257, 'kld': 0.539995, 'same_top': 62.873}
+> C:\kk-quant\llama.cpp\llama-perplexity.exe -m C:\kk-quant\kk-quant\models\qwen25-3b\Q2_K_wiki.gguf -f C:\kk-quant\kk-quant\data\eval_kk.txt --kl-divergence-base C:\kk-quant\kk-quant\models\qwen25-3b\base_kk.kld --kl-divergence -ngl 99 -c 512
+qwen25-3b Q2_K kk {'ppl_q': 18.02717, 'ppl_base': 11.319257, 'kld': 0.708639, 'same_top': 54.873}
+> C:\kk-quant\llama.cpp\llama-perplexity.exe -m C:\kk-quant\kk-quant\models\qwen25-3b\f16.gguf -f C:\kk-quant\kk-quant\data\eval_en.txt --kl-divergence-base C:\kk-quant\kk-quant\models\qwen25-3b\base_en.kld -ngl 99 -c 512
+> C:\kk-quant\llama.cpp\llama-perplexity.exe -m C:\kk-quant\kk-quant\models\qwen25-3b\Q4_K_M_wiki.gguf -f C:\kk-quant\kk-quant\data\eval_en.txt --kl-divergence-base C:\kk-quant\kk-quant\models\qwen25-3b\base_en.kld --kl-divergence -ngl 99 -c 512
+qwen25-3b Q4_K_M en {'ppl_q': 13.550951, 'ppl_base': 13.250524, 'kld': 0.025284, 'same_top': 91.795}
+> C:\kk-quant\llama.cpp\llama-perplexity.exe -m C:\kk-quant\kk-quant\models\qwen25-3b\Q3_K_M_wiki.gguf -f C:\kk-quant\kk-quant\data\eval_en.txt --kl-divergence-base C:\kk-quant\kk-quant\models\qwen25-3b\base_en.kld --kl-divergence -ngl 99 -c 512
+qwen25-3b Q3_K_M en {'ppl_q': 20.145651, 'ppl_base': 13.250524, 'kld': 0.493044, 'same_top': 69.472}
+> C:\kk-quant\llama.cpp\llama-perplexity.exe -m C:\kk-quant\kk-quant\models\qwen25-3b\Q2_K_wiki.gguf -f C:\kk-quant\kk-quant\data\eval_en.txt --kl-divergence-base C:\kk-quant\kk-quant\models\qwen25-3b\base_en.kld --kl-divergence -ngl 99 -c 512
+qwen25-3b Q2_K en {'ppl_q': 16.944193, 'ppl_base': 13.250524, 'kld': 0.299053, 'same_top': 73.695}
+> C:\kk-quant\llama.cpp\llama-imatrix.exe -m C:\kk-quant\kk-quant\models\llama32-3b\f16.gguf -f C:\kk-quant\kk-quant\data\calib_wiki.txt -o C:\kk-quant\kk-quant\models\llama32-3b\imatrix_wiki.dat -ngl 99
+> C:\kk-quant\llama.cpp\llama-quantize.exe --imatrix C:\kk-quant\kk-quant\models\llama32-3b\imatrix_wiki.dat C:\kk-quant\kk-quant\models\llama32-3b\f16.gguf C:\kk-quant\kk-quant\models\llama32-3b\Q4_K_M_wiki.gguf Q4_K_M
+> C:\kk-quant\llama.cpp\llama-quantize.exe --imatrix C:\kk-quant\kk-quant\models\llama32-3b\imatrix_wiki.dat C:\kk-quant\kk-quant\models\llama32-3b\f16.gguf C:\kk-quant\kk-quant\models\llama32-3b\Q3_K_M_wiki.gguf Q3_K_M
+> C:\kk-quant\llama.cpp\llama-quantize.exe --imatrix C:\kk-quant\kk-quant\models\llama32-3b\imatrix_wiki.dat C:\kk-quant\kk-quant\models\llama32-3b\f16.gguf C:\kk-quant\kk-quant\models\llama32-3b\Q2_K_wiki.gguf Q2_K
+> C:\kk-quant\llama.cpp\llama-perplexity.exe -m C:\kk-quant\kk-quant\models\llama32-3b\f16.gguf -f C:\kk-quant\kk-quant\data\eval_kk.txt --kl-divergence-base C:\kk-quant\kk-quant\models\llama32-3b\base_kk.kld -ngl 99 -c 512
+> C:\kk-quant\llama.cpp\llama-perplexity.exe -m C:\kk-quant\kk-quant\models\llama32-3b\Q4_K_M_wiki.gguf -f C:\kk-quant\kk-quant\data\eval_kk.txt --kl-divergence-base C:\kk-quant\kk-quant\models\llama32-3b\base_kk.kld --kl-divergence -ngl 99 -c 512
+llama32-3b Q4_K_M kk {'ppl_q': 14.468971, 'ppl_base': 13.33926, 'kld': 0.058537, 'same_top': 86.353}
+> C:\kk-quant\llama.cpp\llama-perplexity.exe -m C:\kk-quant\kk-quant\models\llama32-3b\Q3_K_M_wiki.gguf -f C:\kk-quant\kk-quant\data\eval_kk.txt --kl-divergence-base C:\kk-quant\kk-quant\models\llama32-3b\base_kk.kld --kl-divergence -ngl 99 -c 512
+llama32-3b Q3_K_M kk {'ppl_q': 16.125651, 'ppl_base': 13.33926, 'kld': 0.169013, 'same_top': 76.676}
+> C:\kk-quant\llama.cpp\llama-perplexity.exe -m C:\kk-quant\kk-quant\models\llama32-3b\Q2_K_wiki.gguf -f C:\kk-quant\kk-quant\data\eval_kk.txt --kl-divergence-base C:\kk-quant\kk-quant\models\llama32-3b\base_kk.kld --kl-divergence -ngl 99 -c 512
+llama32-3b Q2_K kk {'ppl_q': 34.370752, 'ppl_base': 13.33926, 'kld': 0.81474, 'same_top': 52.402}
+> C:\kk-quant\llama.cpp\llama-perplexity.exe -m C:\kk-quant\kk-quant\models\llama32-3b\f16.gguf -f C:\kk-quant\kk-quant\data\eval_en.txt --kl-divergence-base C:\kk-quant\kk-quant\models\llama32-3b\base_en.kld -ngl 99 -c 512
+> C:\kk-quant\llama.cpp\llama-perplexity.exe -m C:\kk-quant\kk-quant\models\llama32-3b\Q4_K_M_wiki.gguf -f C:\kk-quant\kk-quant\data\eval_en.txt --kl-divergence-base C:\kk-quant\kk-quant\models\llama32-3b\base_en.kld --kl-divergence -ngl 99 -c 512
+llama32-3b Q4_K_M en {'ppl_q': 15.774409, 'ppl_base': 15.504097, 'kld': 0.020413, 'same_top': 91.433}
+> C:\kk-quant\llama.cpp\llama-perplexity.exe -m C:\kk-quant\kk-quant\models\llama32-3b\Q3_K_M_wiki.gguf -f C:\kk-quant\kk-quant\data\eval_en.txt --kl-divergence-base C:\kk-quant\kk-quant\models\llama32-3b\base_en.kld --kl-divergence -ngl 99 -c 512
+llama32-3b Q3_K_M en {'ppl_q': 16.360777, 'ppl_base': 15.504097, 'kld': 0.059946, 'same_top': 86.998}
+> C:\kk-quant\llama.cpp\llama-perplexity.exe -m C:\kk-quant\kk-quant\models\llama32-3b\Q2_K_wiki.gguf -f C:\kk-quant\kk-quant\data\eval_en.txt --kl-divergence-base C:\kk-quant\kk-quant\models\llama32-3b\base_en.kld --kl-divergence -ngl 99 -c 512
+llama32-3b Q2_K en {'ppl_q': 21.083193, 'ppl_base': 15.504097, 'kld': 0.335989, 'same_top': 72.338}
+> C:\kk-quant\llama.cpp\llama-imatrix.exe -m C:\kk-quant\kk-quant\models\gemma3-4b\f16.gguf -f C:\kk-quant\kk-quant\data\calib_wiki.txt -o C:\kk-quant\kk-quant\models\gemma3-4b\imatrix_wiki.dat -ngl 22
+> C:\kk-quant\llama.cpp\llama-quantize.exe --imatrix C:\kk-quant\kk-quant\models\gemma3-4b\imatrix_wiki.dat C:\kk-quant\kk-quant\models\gemma3-4b\f16.gguf C:\kk-quant\kk-quant\models\gemma3-4b\Q4_K_M_wiki.gguf Q4_K_M
+> C:\kk-quant\llama.cpp\llama-quantize.exe --imatrix C:\kk-quant\kk-quant\models\gemma3-4b\imatrix_wiki.dat C:\kk-quant\kk-quant\models\gemma3-4b\f16.gguf C:\kk-quant\kk-quant\models\gemma3-4b\Q3_K_M_wiki.gguf Q3_K_M
+> C:\kk-quant\llama.cpp\llama-quantize.exe --imatrix C:\kk-quant\kk-quant\models\gemma3-4b\imatrix_wiki.dat C:\kk-quant\kk-quant\models\gemma3-4b\f16.gguf C:\kk-quant\kk-quant\models\gemma3-4b\Q2_K_wiki.gguf Q2_K
+> C:\kk-quant\llama.cpp\llama-perplexity.exe -m C:\kk-quant\kk-quant\models\gemma3-4b\f16.gguf -f C:\kk-quant\kk-quant\data\eval_kk.txt --kl-divergence-base C:\kk-quant\kk-quant\models\gemma3-4b\base_kk.kld -ngl 22 -c 512
+> C:\kk-quant\llama.cpp\llama-perplexity.exe -m C:\kk-quant\kk-quant\models\gemma3-4b\Q4_K_M_wiki.gguf -f C:\kk-quant\kk-quant\data\eval_kk.txt --kl-divergence-base C:\kk-quant\kk-quant\models\gemma3-4b\base_kk.kld --kl-divergence -ngl 99 -c 512
+gemma3-4b Q4_K_M kk {'ppl_q': 19.494721, 'ppl_base': 18.388001, 'kld': 0.132404, 'same_top': 85.534}
+> C:\kk-quant\llama.cpp\llama-perplexity.exe -m C:\kk-quant\kk-quant\models\gemma3-4b\Q3_K_M_wiki.gguf -f C:\kk-quant\kk-quant\data\eval_kk.txt --kl-divergence-base C:\kk-quant\kk-quant\models\gemma3-4b\base_kk.kld --kl-divergence -ngl 99 -c 512
+gemma3-4b Q3_K_M kk {'ppl_q': 23.21396, 'ppl_base': 18.388001, 'kld': 0.442413, 'same_top': 75.192}
+> C:\kk-quant\llama.cpp\llama-perplexity.exe -m C:\kk-quant\kk-quant\models\gemma3-4b\Q2_K_wiki.gguf -f C:\kk-quant\kk-quant\data\eval_kk.txt --kl-divergence-base C:\kk-quant\kk-quant\models\gemma3-4b\base_kk.kld --kl-divergence -ngl 99 -c 512
+gemma3-4b Q2_K kk {'ppl_q': 29.232498, 'ppl_base': 18.388001, 'kld': 1.081211, 'same_top': 58.983}
+> C:\kk-quant\llama.cpp\llama-perplexity.exe -m C:\kk-quant\kk-quant\models\gemma3-4b\f16.gguf -f C:\kk-quant\kk-quant\data\eval_en.txt --kl-divergence-base C:\kk-quant\kk-quant\models\gemma3-4b\base_en.kld -ngl 22 -c 512
+> C:\kk-quant\llama.cpp\llama-perplexity.exe -m C:\kk-quant\kk-quant\models\gemma3-4b\Q4_K_M_wiki.gguf -f C:\kk-quant\kk-quant\data\eval_en.txt --kl-divergence-base C:\kk-quant\kk-quant\models\gemma3-4b\base_en.kld --kl-divergence -ngl 99 -c 512
+gemma3-4b Q4_K_M en {'ppl_q': 23.624616, 'ppl_base': 23.552206, 'kld': 0.046978, 'same_top': 91.161}
+> C:\kk-quant\llama.cpp\llama-perplexity.exe -m C:\kk-quant\kk-quant\models\gemma3-4b\Q3_K_M_wiki.gguf -f C:\kk-quant\kk-quant\data\eval_en.txt --kl-divergence-base C:\kk-quant\kk-quant\models\gemma3-4b\base_en.kld --kl-divergence -ngl 99 -c 512
+gemma3-4b Q3_K_M en {'ppl_q': 24.904685, 'ppl_base': 23.552206, 'kld': 0.169284, 'same_top': 83.831}
+> C:\kk-quant\llama.cpp\llama-perplexity.exe -m C:\kk-quant\kk-quant\models\gemma3-4b\Q2_K_wiki.gguf -f C:\kk-quant\kk-quant\data\eval_en.txt --kl-divergence-base C:\kk-quant\kk-quant\models\gemma3-4b\base_en.kld --kl-divergence -ngl 99 -c 512
+gemma3-4b Q2_K en {'ppl_q': 27.512521, 'ppl_base': 23.552206, 'kld': 0.505725, 'same_top': 70.92}
+Готово -> C:\kk-quant\kk-quant\results\kld_wiki.csv
