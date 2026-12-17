@@ -2,7 +2,7 @@
 
 Code and results for the paper *"Quantization Hits Kazakh Harder: Lessons for Running Small LLMs in Low-Resource Languages on a Consumer GPU"* (submitted to IEEE DG 2027).
 
-Author: Aleksandr Ermishkin, Qazaq AI Research University, Astana, Kazakhstan.
+Authors: Aleksandr Ermishkin and Dilnura Ali (academic supervisor), Qazaq AI Research University, Astana, Kazakhstan.
 
 ## What is measured
 
